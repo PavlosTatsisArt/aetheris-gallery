@@ -1,0 +1,123 @@
+{
+  "version": 1,
+  "coordinateSystem": "Three.js Y-up, entrance +Z",
+  "woodSource": "https://polyhaven.com/a/white_oak_veneer",
+  "assets": [
+    {
+      "id": "book-table",
+      "model": "book-table.glb",
+      "lightmap": "book-table-light.exr",
+      "collider": {
+        "name": "Books table",
+        "center": [
+          -5,
+          0.45,
+          -8.9
+        ],
+        "size": [
+          3,
+          0.9,
+          1.2
+        ]
+      }
+    },
+    {
+      "id": "bookcase",
+      "model": "bookcase.glb",
+      "lightmap": "bookcase-light.exr",
+      "collider": {
+        "name": "Books bookcase",
+        "center": [
+          -5,
+          1.1,
+          -11.775
+        ],
+        "size": [
+          3,
+          2.2,
+          0.35
+        ]
+      }
+    },
+    {
+      "id": "tech-console",
+      "model": "tech-console.glb",
+      "lightmap": "tech-console-light.exr",
+      "collider": {
+        "name": "Technology console",
+        "center": [
+          5,
+          0.4,
+          -11.62
+        ],
+        "size": [
+          3.5,
+          0.8,
+          0.6
+        ]
+      }
+    },
+    {
+      "id": "tech-screen",
+      "model": "tech-screen.glb",
+      "lightmap": "tech-screen-light.exr",
+      "collider": {
+        "name": "Technology screen",
+        "center": [
+          5,
+          1.95,
+          -11.94
+        ],
+        "size": [
+          3,
+          1.7,
+          0.055
+        ]
+      }
+    }
+  ],
+  "shadows": [
+    {
+      "file": "book-table-shadow.png",
+      "center": [
+        -5,
+        0.003,
+        -8.9
+      ],
+      "size": [
+        3.9,
+        2.15
+      ]
+    },
+    {
+      "file": "bookcase-shadow.png",
+      "center": [
+        -5,
+        0.003,
+        -11.45
+      ],
+      "size": [
+        3.45,
+        0.95
+      ]
+    },
+    {
+      "file": "tech-console-shadow.png",
+      "center": [
+        5,
+        0.003,
+        -11.38
+      ],
+      "size": [
+        3.95,
+        1.1
+      ]
+    }
+  ],
+  "clearancesMeters": {
+    "tableToBookcase": 2.1,
+    "tableToLeftWall": 1.5,
+    "centralClearWidth": 6.75,
+    "consoleToRearWall": 0.08
+  }
+}

@@ -1,0 +1,106 @@
+[
+  {
+    "name": "Floor",
+    "file": "lightmaps/light_00.exr",
+    "uvChannel": 1,
+    "width": 1024,
+    "height": 1024,
+    "runtimeFile": "lightmaps/light_00_filtered.exr"
+  },
+  {
+    "name": "Ceiling",
+    "file": "lightmaps/light_01.exr",
+    "uvChannel": 1,
+    "width": 1024,
+    "height": 1024,
+    "runtimeFile": "lightmaps/light_01_filtered.exr"
+  },
+  {
+    "name": "Side wall",
+    "file": "lightmaps/light_02.exr",
+    "uvChannel": 1,
+    "width": 1024,
+    "height": 1024,
+    "runtimeFile": "lightmaps/light_02_filtered.exr"
+  },
+  {
+    "name": "Side wall.001",
+    "file": "lightmaps/light_03.exr",
+    "uvChannel": 1,
+    "width": 1024,
+    "height": 1024,
+    "runtimeFile": "lightmaps/light_03_filtered.exr"
+  },
+  {
+    "name": "Rear wall",
+    "file": "lightmaps/light_04.exr",
+    "uvChannel": 1,
+    "width": 1024,
+    "height": 1024,
+    "runtimeFile": "lightmaps/light_04_filtered.exr"
+  },
+  {
+    "name": "Entrance wall",
+    "file": "lightmaps/light_05.exr",
+    "uvChannel": 1,
+    "width": 1024,
+    "height": 1024,
+    "runtimeFile": "lightmaps/light_05_filtered.exr"
+  },
+  {
+    "name": "Entrance wall.001",
+    "file": "lightmaps/light_06.exr",
+    "uvChannel": 1,
+    "width": 1024,
+    "height": 1024,
+    "runtimeFile": "lightmaps/light_06_filtered.exr"
+  },
+  {
+    "name": "Entrance lintel",
+    "file": "lightmaps/light_07.exr",
+    "uvChannel": 1,
+    "width": 1024,
+    "height": 1024,
+    "runtimeFile": "lightmaps/light_07_filtered.exr"
+  },
+  {
+    "name": "Exhibition wall",
+    "file": "lightmaps/light_08.exr",
+    "uvChannel": 1,
+    "width": 1024,
+    "height": 1024,
+    "runtimeFile": "lightmaps/light_08_filtered.exr"
+  },
+  {
+    "name": "Exhibition wall.001",
+    "file": "lightmaps/light_09.exr",
+    "uvChannel": 1,
+    "width": 1024,
+    "height": 1024,
+    "runtimeFile": "lightmaps/light_09_filtered.exr"
+  },
+  {
+    "name": "Exterior paved approach",
+    "file": "lightmaps/light_10.exr",
+    "uvChannel": 1,
+    "width": 512,
+    "height": 512,
+    "runtimeFile": "lightmaps/light_10_filtered.exr"
+  },
+  {
+    "name": "Exterior ground",
+    "file": "lightmaps/light_11.exr",
+    "uvChannel": 1,
+    "width": 512,
+    "height": 512,
+    "runtimeFile": "lightmaps/light_11_filtered.exr"
+  },
+  {
+    "name": "Exterior ground.001",
+    "file": "lightmaps/light_12.exr",
+    "uvChannel": 1,
+    "width": 512,
+    "height": 512,
+    "runtimeFile": "lightmaps/light_12_filtered.exr"
+  }
+]

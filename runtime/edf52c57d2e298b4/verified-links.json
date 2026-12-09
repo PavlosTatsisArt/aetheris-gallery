@@ -1,0 +1,116 @@
+{
+  "verifiedDate": "2026-12-08",
+  "method": "Live retrieval of published official links and page title/content checks",
+  "links": [
+    {
+      "id": "ART-001",
+      "title": "Aetheris – The Soul Mechanica",
+      "url": "https://pavlostatsis.com/artworks/aetheris-the-soul-mechanica/",
+      "label": "View Artwork ↗",
+      "sold": false,
+      "status": 200,
+      "verifiedTitle": "Aetheris — The Soul Mechanica | Original Artwork by Pavlos Tatsis",
+      "source": "https://pavlostatsis.com/artworks/",
+      "soldSource": null
+    },
+    {
+      "id": "ART-002",
+      "title": "Airborne Deity – The Breath of the Infinite",
+      "url": "https://pavlostatsis.com/artworks/airborne-deity/",
+      "label": "View Artwork ↗",
+      "sold": false,
+      "status": 200,
+      "verifiedTitle": "Airborne Deity — The Breath of the Infinite | Original Artwork by Pavlos Tatsis",
+      "source": "https://pavlostatsis.com/artworks/",
+      "soldSource": null
+    },
+    {
+      "id": "ART-003",
+      "title": "Fire Spirit – The Elemental Flame",
+      "url": "https://pavlostatsis.com/artworks/fire-spirit/",
+      "label": "View Artwork ↗",
+      "sold": false,
+      "status": 200,
+      "verifiedTitle": "Fire Spirit — The Elemental Flame | Original Artwork by Pavlos Tatsis",
+      "source": "https://pavlostatsis.com/artworks/",
+      "soldSource": null
+    },
+    {
+      "id": "ART-004",
+      "title": "Mechanic Muse – The Origin of Creation",
+      "url": "https://pavlostatsis.com/artworks/mechanic-muse/",
+      "label": "View Artwork ↗",
+      "sold": false,
+      "status": 200,
+      "verifiedTitle": "Mechanic Muse — The Origin of Creation | Original Artwork by Pavlos Tatsis",
+      "source": "https://pavlostatsis.com/artworks/",
+      "soldSource": null
+    },
+    {
+      "id": "ART-005",
+      "title": "Time Keeper",
+      "url": "https://pavlostatsis.com/artworks/time-keeper/",
+      "label": "View Artwork ↗",
+      "sold": false,
+      "status": 200,
+      "verifiedTitle": "Time Keeper | Original Artwork by Pavlos Tatsis",
+      "source": "https://pavlostatsis.com/artworks/",
+      "soldSource": null
+    },
+    {
+      "id": "ART-007",
+      "title": "Lone Current",
+      "url": "https://pavlostatsis.com/artworks/lone-current/",
+      "label": "View Artwork ↗",
+      "sold": false,
+      "status": 200,
+      "verifiedTitle": "Lone Current | Relief & Mixed Media Art by Pavlos Tatsis",
+      "source": "https://pavlostatsis.com/artworks/",
+      "soldSource": null
+    },
+    {
+      "id": "ART-006",
+      "title": "Crimson Soil",
+      "url": "https://pavlostatsis.com/artworks/crimson-soil/",
+      "label": "View Artwork ↗",
+      "sold": false,
+      "status": 200,
+      "verifiedTitle": "Crimson Soil | Relief & Mixed Media Artwork by Pavlos Tatsis",
+      "source": "https://pavlostatsis.com/artworks/",
+      "soldSource": null
+    },
+    {
+      "id": "ART-008",
+      "title": "Forbidden Touch",
+      "url": "https://pavlostatsis.com/artworks/",
+      "label": "Explore Artworks ↗",
+      "sold": false,
+      "status": 200,
+      "verifiedTitle": "Original Artworks by Pavlos Tatsis | Contemporary Mixed Media & Airbrush Art",
+      "source": "https://pavlostatsis.com/artworks/",
+      "soldSource": null
+    },
+    {
+      "id": "HEARTBEAT",
+      "title": "Heartbeat",
+      "url": "https://pavlostatsis.com/artworks/",
+      "label": "Explore Artworks ↗",
+      "sold": false,
+      "status": 200,
+      "verifiedTitle": "Original Artworks by Pavlos Tatsis | Contemporary Mixed Media & Airbrush Art",
+      "source": "https://pavlostatsis.com/artworks/",
+      "soldSource": null
+    },
+    {
+      "id": "ART-009",
+      "title": "Spirit of Spring",
+      "url": "https://pavlostatsis.com/artworks/",
+      "label": "Explore Artworks ↗",
+      "sold": true,
+      "status": 200,
+      "verifiedTitle": "Original Artworks by Pavlos Tatsis | Contemporary Mixed Media & Airbrush Art",
+      "source": "https://pavlostatsis.com/artworks/",
+      "soldSource": "Owner Phase 06 instruction"
+    }
+  ]
+}
