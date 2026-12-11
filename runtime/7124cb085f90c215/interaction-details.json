@@ -1,0 +1,75 @@
+{
+  "defaultLocale": "en",
+  "books": {
+    "drawing-02": {
+      "sourceDescription": "Προοπτική και κατασκευή χώρων με μολύβι.",
+      "language": "el",
+      "url": "https://pavlostatsis.com/books-and-guides/e-books-gr/#sxedio-gr-02",
+      "description": "A practical guide to perspective and constructing spaces with a pencil.",
+      "source": "https://books.pavlostatsis.com/"
+    },
+    "survival": {
+      "sourceDescription": "Οικογενειακή ετοιμότητα για κρίσεις και καταστροφές.",
+      "language": "el",
+      "url": "https://pavlostatsis.com/books-and-guides/e-books-gr/#survival-book-gr",
+      "description": "A guide to family preparedness for crises and disasters.",
+      "source": "https://books.pavlostatsis.com/"
+    },
+    "pocket-guide": {
+      "sourceDescription": "Πρακτικές οδηγίες και λίστες οικογενειακής προετοιμασίας.",
+      "language": "el",
+      "url": "https://pavlostatsis.com/books-and-guides/e-books-gr/#survival-guide-gr",
+      "description": "Practical instructions and checklists for family preparedness.",
+      "source": "https://books.pavlostatsis.com/"
+    },
+    "drawing-03": {
+      "sourceDescription": "Μετωπικό πορτρέτο με μολύβι, βήμα βήμα.",
+      "language": "el",
+      "url": "https://pavlostatsis.com/books-and-guides/e-books-gr/#sxedio-gr-03",
+      "description": "A step-by-step guide to a front-facing pencil portrait.",
+      "source": "https://books.pavlostatsis.com/"
+    },
+    "drawing-04": {
+      "sourceDescription": "Αναλογίες, αρθρώσεις και κίνηση.",
+      "language": "el",
+      "url": "https://pavlostatsis.com/books-and-guides/e-books-gr/#sxedio-gr-04",
+      "description": "A guide to human proportions, joints and movement.",
+      "source": "https://books.pavlostatsis.com/"
+    },
+    "ai-video-gr": {
+      "sourceDescription": "Δημιουργία βίντεο με εργαλεία τεχνητής νοημοσύνης.",
+      "language": "el",
+      "url": "https://pavlostatsis.com/books-and-guides/e-books-gr/#ai-video-creator-gr",
+      "description": "A guide to creating videos with artificial intelligence tools.",
+      "source": "https://books.pavlostatsis.com/"
+    },
+    "drawing-01": {
+      "sourceDescription": "Παρατήρηση, κατασκευή και σκίαση.",
+      "language": "el",
+      "url": "https://pavlostatsis.com/books-and-guides/e-books-gr/#sxedio-gr-01",
+      "description": "An introduction to observation, construction and shading with a pencil.",
+      "source": "https://books.pavlostatsis.com/"
+    },
+    "ai-video-de": {
+      "sourceDescription": "Praxisleitfaden zur KI-gestützten Videoproduktion.",
+      "language": "de",
+      "url": "https://pavlostatsis.com/books-and-guides/e-books-de/#ai-video-creator-de",
+      "description": "A practical guide to AI-assisted video production.",
+      "source": "https://books.pavlostatsis.com/"
+    }
+  },
+  "languageLinks": {
+    "el": "https://pavlostatsis.com/books-and-guides/e-books-gr/",
+    "de": "https://pavlostatsis.com/books-and-guides/e-books-de/",
+    "en": null
+  },
+  "verifiedOn": "2026-12-08",
+  "application": {
+    "googlePlay": "https://play.google.com/store/apps/details?id=com.pavlos25.MysticMatch",
+    "subtitle": "Mystic Match3 Puzzle Adventure",
+    "url": "https://apps.pavlostatsis.com",
+    "title": "Mystic Match",
+    "source": "https://apps.pavlostatsis.com/",
+    "description": "An Android match-3 puzzle game with colorful characters, obstacles and magical landscapes."
+  }
+}
