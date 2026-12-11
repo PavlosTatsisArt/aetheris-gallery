@@ -56,12 +56,82 @@
       "url": "https://pavlostatsis.com/books-and-guides/e-books-de/#ai-video-creator-de",
       "description": "A practical guide to AI-assisted video production.",
       "source": "https://books.pavlostatsis.com/"
+    },
+    "drawing-en-01": {
+      "language": "en",
+      "url": "https://books.pavlostatsis.com/",
+      "description": "This edition will be available soon. Visit our main books website for updates.",
+      "availability": "coming-soon",
+      "source": "Owner PHASE 16 instruction and original cover"
+    },
+    "drawing-en-02": {
+      "language": "en",
+      "url": "https://books.pavlostatsis.com/",
+      "description": "This edition will be available soon. Visit our main books website for updates.",
+      "availability": "coming-soon",
+      "source": "Owner PHASE 16 instruction and original cover"
+    },
+    "drawing-en-03": {
+      "language": "en",
+      "url": "https://books.pavlostatsis.com/",
+      "description": "This edition will be available soon. Visit our main books website for updates.",
+      "availability": "coming-soon",
+      "source": "Owner PHASE 16 instruction and original cover"
+    },
+    "drawing-en-04": {
+      "language": "en",
+      "url": "https://books.pavlostatsis.com/",
+      "description": "This edition will be available soon. Visit our main books website for updates.",
+      "availability": "coming-soon",
+      "source": "Owner PHASE 16 instruction and original cover"
+    },
+    "ai-knowledge-en": {
+      "language": "en",
+      "url": "https://books.pavlostatsis.com/",
+      "description": "This edition will be available soon. Visit our main books website for updates.",
+      "availability": "coming-soon",
+      "source": "Owner PHASE 16 instruction and original cover"
+    },
+    "drawing-de-01": {
+      "language": "de",
+      "url": "https://books.pavlostatsis.com/",
+      "description": "This edition will be available soon. Visit our main books website for updates.",
+      "availability": "coming-soon",
+      "source": "Owner PHASE 16 instruction and original cover"
+    },
+    "drawing-de-02": {
+      "language": "de",
+      "url": "https://books.pavlostatsis.com/",
+      "description": "This edition will be available soon. Visit our main books website for updates.",
+      "availability": "coming-soon",
+      "source": "Owner PHASE 16 instruction and original cover"
+    },
+    "drawing-de-03": {
+      "language": "de",
+      "url": "https://books.pavlostatsis.com/",
+      "description": "This edition will be available soon. Visit our main books website for updates.",
+      "availability": "coming-soon",
+      "source": "Owner PHASE 16 instruction and original cover"
+    },
+    "drawing-de-04": {
+      "language": "de",
+      "url": "https://books.pavlostatsis.com/",
+      "description": "This edition will be available soon. Visit our main books website for updates.",
+      "availability": "coming-soon",
+      "source": "Owner PHASE 16 instruction and original cover"
+    },
+    "ai-knowledge-de": {
+      "language": "de",
+      "url": "https://books.pavlostatsis.com/",
+      "description": "This edition will be available soon. Visit our main books website for updates.",
+      "availability": "coming-soon",
+      "source": "Owner PHASE 16 instruction and original cover"
     }
   },
   "languageLinks": {
     "el": "https://pavlostatsis.com/books-and-guides/e-books-gr/",
     "de": "https://pavlostatsis.com/books-and-guides/e-books-de/",
-    "en": null
+    "en": "https://books.pavlostatsis.com/"
   },
   "verifiedOn": "2026-12-08",
   "application": {
